@@ -16,13 +16,13 @@ This project was created for the ["Data Analyst Interview Preparation Skill Path
     - Write a short paragraph explaining visualisation choices, the process of producing the metrics, and the variation recommended to the team based on the findings.
 
 #### Contents:
-All of the project files can be downloaded as one zip file: [AB-Test-Practice.zip](''). The requirements are available in the [requirements.txt]('') file.
+All of the project files can be downloaded as one zip file: [AB-Test-Practice.zip](''). The requirements are available in the [requirements.txt]('https://github.com/FaatimahMajothi98/A-B-Testing-Analysis-Practice-Project/blob/master/AB-Test-Practice/requirements.txt') file.
 
 
-- Documentation of the steps taken: Jupyter Notebook []('').
+- Documentation of the steps taken: Jupyter Notebook [AB_Test_Analysis.ipynb]('https://github.com/FaatimahMajothi98/A-B-Testing-Analysis-Practice-Project/blob/master/AB-Test-Practice/AB_Test_Analysis.ipynb').
 - Written summary of the analysis findings as a Microsoft Word document: []('').
-- Supplemental visualisations stored in a folder: [data_vizzes]('').
-- Data used in the project stored in a folder: [Data]('')
+- Supplemental visualisations stored in a folder: [data_vizzes]('https://github.com/FaatimahMajothi98/A-B-Testing-Analysis-Practice-Project/tree/master/AB-Test-Practice/data_vizzes').
+- Data used in the project stored in a folder: [Data]('https://github.com/FaatimahMajothi98/A-B-Testing-Analysis-Practice-Project/tree/master/AB-Test-Practice/Data')
 
 
 ### Links/Credits:
