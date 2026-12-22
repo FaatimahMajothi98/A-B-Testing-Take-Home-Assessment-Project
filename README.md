@@ -26,6 +26,6 @@ All of the project files can be downloaded as one zip file: [AB-Test-Practice.zi
 
 
 ### Links/Credits:
-- Citation: [Young, Scott W.H. (2014) A/B Testing Web Analytics Data]('https://journals.publishing.umich.edu/weaveux/article/pubid/12535642.0001.101/')
+- Citation: [Young, Scott W.H. (2014) A/B Testing Web Analytics Data]('https://journals.publishing.umich.edu/weaveux/article/pubid/12535642.0001.101/')/[Young, S., (2014) “Improving Library User Experience with A/B Testing: Principles and Process”, Weave: Journal of Library User Experience 1(1). doi:]('https://doi.org/10.3998/weave.12535642.0001.101')
 - Codecademy Assignment: [Take-Home Project Overview]('https://www.codecademy.com/paths/intprep-data-analyst-interview-prep/tracks/intprep-visualization-communication-experimental-design/modules/intprep-experimental-design/articles/intprep-a-b-testing-take-home')
 - Analytics Data Website Source: [A/B Testing Web Analytics Data dataset]('https://scholarworks.montana.edu/items/ac4aa35e-e5b6-4c60-b0c3-6a60ef0584f2')
