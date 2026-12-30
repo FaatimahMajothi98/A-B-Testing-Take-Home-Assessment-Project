@@ -1,21 +1,21 @@
 # A/B Testing - Take-Home Practice Project
 **By Faatimah Majothi**
 
-#### Introduction:
+### Introduction:
 This project was created for the ["Data Analyst Interview Preparation Skill Path-Experimental Design" take-home practice project](https://www.codecademy.com/paths/intprep-data-analyst-interview-prep/tracks/intprep-visualization-communication-experimental-design/modules/intprep-experimental-design/articles/intprep-a-b-testing-take-home) on [Codecademy](https://www.codecademy.com/learn), with the intention of showcasing applied data analyst skills, workflow and techniques developed over multiple Data Analyst courses.
 
-#### Project Goals:
-- Part 1:
+### Project Goals:
+- **Part 1:**
     - Read, interpret, and explain the dataset provided.
     - Calculate the median average time on a page.
     - Calculate the average total daily page views.
     - Find any outliers.
-- Part 2:
+- **Part 2:**
     - Demonstrate data analysis skills using the dataset.
     - Create a visual representation of the click-through rate, bounce rate, and exit rate for all five variations of the A/B test.
     - Write a short paragraph explaining visualisation choices, the process of producing the metrics, and the variation recommended to the team based on the findings.
 
-#### Contents:
+### Contents:
 All of the project files can be downloaded from the following links. Due to GitHub's file storage limits, and issues with the large-file storage, a zipped folder is unavailable, but may be added in future updates. The requirements are available in the [requirements.txt](https://github.com/FaatimahMajothi98/A-B-Testing-Analysis-Practice-Project/blob/master/AB-Test-Practice/requirements.txt) file.
 
 
